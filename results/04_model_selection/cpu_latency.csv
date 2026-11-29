@@ -1,0 +1,6 @@
+﻿model_key,model,run_id,device,cpu_threads,batch_size,measured_requests,warmup_requests,load_ms,mean_ms,p50_ms,p95_ms,samples_per_second,model_size_mib,weights_mib,tokenizer_mib,pipeline_mib,auxiliary_mib
+mnb,Multinomial Naive Bayes,mnb_tweeteval-b3a375b_preprocess-v1_tuned-001,cpu,4,1,240,20,438.33860000,1.21636792,1.02760000,2.09275000,822.11967802,2.30284023,0.00000000,0.00000000,2.30284023,0.00000000
+logreg,Logistic Regression,logreg_tweeteval-b3a375b_preprocess-v1_tuned-001,cpu,4,1,240,20,244.74940000,0.79186792,0.77465000,1.39683000,1262.83686831,1.63646603,0.00000000,0.00000000,1.63646603,0.00000000
+linear_svm,Linear SVM,linear_svm_tweeteval-b3a375b_preprocess-v1_tuned-001,cpu,4,1,240,20,258.66860000,0.91031708,0.89610000,1.36209500,1098.51832763,1.63111115,0.00000000,0.00000000,1.63111115,0.00000000
+bert,BERT Base Uncased,bert_tweeteval-b3a375b_preprocess-v1_baseline-001,cpu,4,1,240,20,301.81330000,57.46506500,56.73690000,75.08136500,17.40187712,418.57434273,417.67284775,0.90066051,0.00000000,0.00083447
+twitter_roberta,Twitter-RoBERTa Base,twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001,cpu,4,1,240,20,322.30060000,57.31982958,56.76275000,72.75938500,17.44596952,480.11066246,475.51717758,4.59260273,0.00000000,0.00088215

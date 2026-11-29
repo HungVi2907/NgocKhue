@@ -1,0 +1,5 @@
+﻿model_key,batch_size,batches,seconds,precision,peak_allocated_mib,peak_reserved_mib,gpu
+bert,8,40,4.553725,torch.bfloat16,2132.222656,2244.000000,NVIDIA GeForce RTX 3050 Laptop GPU
+twitter_roberta,8,40,3.958429,torch.bfloat16,2344.159668,2534.000000,NVIDIA GeForce RTX 3050 Laptop GPU
+bert,16,32,3.980694,torch.bfloat16,1936.113281,2136.000000,NVIDIA GeForce RTX 3050 Laptop GPU
+twitter_roberta,16,32,2.975987,torch.bfloat16,2068.711914,2334.000000,NVIDIA GeForce RTX 3050 Laptop GPU

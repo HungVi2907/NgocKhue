@@ -1,0 +1,4 @@
+﻿split,samples,missing_text,blank_text,missing_label,invalid_label,exact_duplicate_rows_after_first,normalized_duplicate_rows_after_first,normalized_duplicate_groups,normalized_groups_with_conflicting_labels
+train,45615,0,0,0,0,29,30,26,3
+validation,2000,0,0,0,0,0,0,0,0
+test,12284,0,0,0,0,0,4,3,3

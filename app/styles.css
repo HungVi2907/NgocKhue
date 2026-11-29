@@ -1,0 +1,39 @@
+  [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+    background: #f4f7fb;
+  }
+
+  [data-testid="stMainBlockContainer"] {
+    max-width: 67rem;
+    padding-top: 4.3rem;
+    padding-bottom: 2rem;
+  }
+
+  [data-testid="stHeadingWithActionElements"] h1 {
+    color: #132846;
+    font-size: clamp(2.2rem, 5vw, 3.05rem);
+    letter-spacing: -0.05em;
+    line-height: 1.12;
+  }
+
+  .st-key-tweet_panel, .st-key-result_panel, .st-key-model_panel {
+    background: #fff;
+    border-radius: 0.95rem;
+    box-shadow: 0 5px 22px #1f41600c;
+  }
+
+  .st-key-tweet_panel h3, .st-key-result_panel h3 {
+    color: #132846;
+    font-size: 1.2rem;
+  }
+
+  .st-key-tweet_panel textarea {
+    line-height: 1.55;
+  }
+
+  .st-key-result_panel [data-testid="stBadge"] span {
+    font-size: 1.05rem;
+  }
+
+  @media (max-width: 630px) {
+    [data-testid="stMainBlockContainer"] { padding-top: 2.5rem; }
+  }

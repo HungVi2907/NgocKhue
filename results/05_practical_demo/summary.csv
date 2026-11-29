@@ -1,0 +1,5 @@
+﻿reference_label,samples,correct,incorrect,accuracy
+negative,8,3,5,0.37500000
+neutral,8,6,2,0.75000000
+positive,8,5,3,0.62500000
+overall,24,14,10,0.58333333

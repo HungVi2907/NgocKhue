@@ -1,0 +1,16 @@
+﻿model_key,run_id,label,precision,recall,f1,support
+mnb,mnb_tweeteval-b3a375b_preprocess-v1_tuned-001,negative,0.64193949,0.38997986,0.48519969,3972
+mnb,mnb_tweeteval-b3a375b_preprocess-v1_tuned-001,neutral,0.58316888,0.69681657,0.63494743,5937
+mnb,mnb_tweeteval-b3a375b_preprocess-v1_tuned-001,positive,0.51566439,0.60294737,0.55590062,2375
+logreg,logreg_tweeteval-b3a375b_preprocess-v1_tuned-001,negative,0.56407374,0.63167170,0.59596200,3972
+logreg,logreg_tweeteval-b3a375b_preprocess-v1_tuned-001,neutral,0.64083830,0.56139464,0.59849165,5937
+logreg,logreg_tweeteval-b3a375b_preprocess-v1_tuned-001,positive,0.54876660,0.60884211,0.57724551,2375
+linear_svm,linear_svm_tweeteval-b3a375b_preprocess-v1_tuned-001,negative,0.58366481,0.55412890,0.56851350,3972
+linear_svm,linear_svm_tweeteval-b3a375b_preprocess-v1_tuned-001,neutral,0.62354189,0.59423951,0.60853816,5937
+linear_svm,linear_svm_tweeteval-b3a375b_preprocess-v1_tuned-001,positive,0.52224168,0.62778947,0.57017208,2375
+bert,bert_tweeteval-b3a375b_preprocess-v1_baseline-001,negative,0.70376549,0.74345418,0.72306562,3972
+bert,bert_tweeteval-b3a375b_preprocess-v1_baseline-001,neutral,0.72633083,0.68485767,0.70498483,5937
+bert,bert_tweeteval-b3a375b_preprocess-v1_baseline-001,positive,0.67389558,0.70652632,0.68982528,2375
+twitter_roberta,twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001,negative,0.70348325,0.80337362,0.75011754,3972
+twitter_roberta,twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001,neutral,0.76224189,0.65285498,0.70332063,5937
+twitter_roberta,twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001,positive,0.68006008,0.76252632,0.71893609,2375

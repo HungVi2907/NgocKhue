@@ -1,0 +1,33 @@
+{
+  "samples_path": "data/processed/practical_demo/v1/samples.jsonl",
+  "samples_sha256": "148e48c4912654b7629dd274331c9621d0dc200e4aea87681c1b5cf60ba52029",
+  "size": 24,
+  "reference_labels": {
+    "neutral": 8,
+    "negative": 8,
+    "positive": 8
+  },
+  "features": {
+    "mention_or_url": 11,
+    "negation": 6,
+    "hashtag": 4
+  },
+  "source": "datahiveai/Twitter-Conversations-Sentiment-Dataset",
+  "source_revision": "c8dfc674276348437481c2513882fc1d78ef062e",
+  "source_sha256": "c1a66f14e4bce8188122ff8ad2670e39ec1ed3977c9a3ca3d0286df22ea60bfd",
+  "source_license": "CC BY-NC 4.0",
+  "seed": 42,
+  "selection": "Thread roots with supplied labels, balanced by label and covering text features",
+  "text_changes": {
+    "<USER>": "@user",
+    "<URL>": "http"
+  },
+  "tweeteval_sentiment_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "overlap_check_split_sizes": {
+    "train": 45615,
+    "validation": 2000,
+    "test": 12284
+  },
+  "overlap_key": "Stage 2 text normalization followed by Unicode case folding",
+  "selected_tweeteval_matches": 0
+}

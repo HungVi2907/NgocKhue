@@ -1,0 +1,403 @@
+{
+  "locked_at_utc": "2026-11-29T06:47:54+00:00",
+  "dataset_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "preprocess_version": "v1",
+  "split_sha256": {
+    "train": "a1176ffe5471c6d5b55c6981dcc4bc86285edb7c169c427c600e78df053f3459",
+    "validation": "5254467ccc6581ec569464112460535f8798660a197d9a48ac3737d6bb545c44",
+    "test": "d9f86b8280393e21c9f6cb8e580d5c963fe3245acf3717e29a424df073f6bd92"
+  },
+  "validation_rows": 2000,
+  "seed": 42,
+  "selection_rule": {
+    "within_model": "highest validation macro F1; prefer baseline in an exact tie",
+    "cross_model": "within threshold of best validation macro F1, then lowest CPU p95, size, higher macro F1",
+    "near_best_macro_f1_threshold": 0.005,
+    "eligible_model_keys": [
+      "twitter_roberta"
+    ]
+  },
+  "cpu_latency_protocol": {
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "threads": 4,
+    "batch_size": 1,
+    "repetitions": 2,
+    "warmup_requests": 20,
+    "validation_row_indices": [
+      1860,
+      353,
+      1333,
+      905,
+      1289,
+      1273,
+      938,
+      1731,
+      65,
+      1323,
+      56,
+      1292,
+      1118,
+      584,
+      374,
+      275,
+      746,
+      128,
+      1646,
+      1852,
+      674,
+      1664,
+      1981,
+      1083,
+      1922,
+      99,
+      1179,
+      964,
+      792,
+      29,
+      628,
+      944,
+      572,
+      907,
+      1080,
+      450,
+      1609,
+      1290,
+      1078,
+      254,
+      124,
+      1927,
+      251,
+      585,
+      1568,
+      824,
+      507,
+      889,
+      70,
+      1608,
+      1532,
+      247,
+      1450,
+      212,
+      909,
+      1741,
+      1244,
+      1696,
+      1182,
+      361,
+      1473,
+      678,
+      1621,
+      1089,
+      1987,
+      1847,
+      987,
+      1512,
+      111,
+      1487,
+      1453,
+      383,
+      1395,
+      1054,
+      755,
+      324,
+      1623,
+      787,
+      368,
+      1819,
+      69,
+      857,
+      1483,
+      1555,
+      1691,
+      1474,
+      1798,
+      478,
+      281,
+      1647,
+      1556,
+      1729,
+      210,
+      297,
+      1884,
+      1833,
+      651,
+      1233,
+      1502,
+      1931,
+      916,
+      993,
+      429,
+      1370,
+      239,
+      879,
+      620,
+      256,
+      611,
+      544,
+      771,
+      1419,
+      1041,
+      1789,
+      759,
+      382,
+      1103,
+      973,
+      352,
+      1605
+    ],
+    "includes": [
+      "Stage 2 text normalization",
+      "TF-IDF or tokenization",
+      "prediction"
+    ]
+  },
+  "selected_model_key": "twitter_roberta",
+  "selected_run_id": "twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001",
+  "validation_evidence_sha256": {
+    "validation_candidates.csv": "40cff8f2f614f58787325d0cfb173d61951a3fc81f577394d83b71dd7f689001",
+    "validation_comparison.csv": "5c94feff2cd6f6b177a281addfeebd2a340361deb0be59dda1918b1161fb8f74",
+    "search_trials.csv": "83ef6a2ad867effad567f1a92fc3a95fc396e22b55af775734166d88f0585c79",
+    "cpu_latency.csv": "ffc67a1ac96fed7f854fcd8fd8c55b0ea85468e93b5080167b5a7dcc4b7d0ade",
+    "cpu_latency_samples.csv": "8e5e2ea0b4362ef1a6ca8b13ce3187c408cebf25c1b23d4f8cc1219c726771d0"
+  },
+  "models": [
+    {
+      "model_key": "mnb",
+      "model": "Multinomial Naive Bayes",
+      "family": "classical_ml",
+      "run_id": "mnb_tweeteval-b3a375b_preprocess-v1_tuned-001",
+      "variant": "tuned",
+      "artifact": "artifacts/mnb_tweeteval-b3a375b_preprocess-v1_tuned-001",
+      "validation_macro_f1": 0.6006619369555795,
+      "cpu_p50_ms": 1.0276,
+      "cpu_p95_ms": 2.0927499999999988,
+      "model_size_mib": 2.302840232849121,
+      "model_entry": "pipeline.joblib",
+      "parameters": {
+        "baseline": "mnb_tweeteval-b3a375b_preprocess-v1_baseline-001",
+        "grid": [
+          {
+            "tfidf__ngram_range": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "classifier__alpha": [
+              0.1,
+              0.5,
+              1.0
+            ]
+          }
+        ],
+        "folds": 3,
+        "cv_strategy": "StratifiedKFold(shuffle=True)",
+        "scoring": "f1_macro"
+      },
+      "best_parameters": {
+        "classifier__alpha": 0.1,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "artifact_sha256": {
+        "pipeline.joblib": "8ef430ec53561b38b5e4138ef29103a770b662ad357a0ece4627754fb2735e10",
+        "run.json": "b13773588cce86fee9c3bb3c52fce5ba8800dad859951e11b94a1559409bc6b7",
+        "search_trials.csv": "326607f87723c74e717eee88e9f71212bc9e5afed706c57970c8380865b9c537",
+        "validation_predictions.csv": "b3a3d80191a49778d4f3858e555f747db63fd85d43e32cd23bb68238bb83a371"
+      }
+    },
+    {
+      "model_key": "logreg",
+      "model": "Logistic Regression",
+      "family": "classical_ml",
+      "run_id": "logreg_tweeteval-b3a375b_preprocess-v1_tuned-001",
+      "variant": "tuned",
+      "artifact": "artifacts/logreg_tweeteval-b3a375b_preprocess-v1_tuned-001",
+      "validation_macro_f1": 0.6454126610023968,
+      "cpu_p50_ms": 0.7746500000000001,
+      "cpu_p95_ms": 1.39683,
+      "model_size_mib": 1.6364660263061523,
+      "model_entry": "pipeline.joblib",
+      "parameters": {
+        "baseline": "logreg_tweeteval-b3a375b_preprocess-v1_baseline-001",
+        "grid": [
+          {
+            "classifier__C": [
+              0.5,
+              2.0
+            ],
+            "classifier__class_weight": [
+              null,
+              "balanced"
+            ]
+          },
+          {
+            "tfidf__ngram_range": [
+              [
+                1,
+                1
+              ]
+            ],
+            "classifier__class_weight": [
+              "balanced"
+            ]
+          }
+        ],
+        "folds": 3,
+        "cv_strategy": "StratifiedKFold(shuffle=True)",
+        "scoring": "f1_macro"
+      },
+      "best_parameters": {
+        "classifier__C": 2.0,
+        "classifier__class_weight": "balanced"
+      },
+      "artifact_sha256": {
+        "pipeline.joblib": "67e18369fe6bec7885775dc16d48545875490c91f3d4393b71a3fdebcbee16c2",
+        "run.json": "4f33a7e43dab4a5dd33f013816e644387da1b2be6e032084b030d7a48a65fcfc",
+        "search_trials.csv": "ebce390096b96ceb26409ce0c0274e44dc3d2eefd76a46d036e799ee9c16db6a",
+        "validation_predictions.csv": "1195fd9f6f99cee453700acb284242e95fbcd10a3cb4628a357b14d4ec1ebec7"
+      }
+    },
+    {
+      "model_key": "linear_svm",
+      "model": "Linear SVM",
+      "family": "classical_ml",
+      "run_id": "linear_svm_tweeteval-b3a375b_preprocess-v1_tuned-001",
+      "variant": "tuned",
+      "artifact": "artifacts/linear_svm_tweeteval-b3a375b_preprocess-v1_tuned-001",
+      "validation_macro_f1": 0.6525150984784839,
+      "cpu_p50_ms": 0.8961,
+      "cpu_p95_ms": 1.3620949999999996,
+      "model_size_mib": 1.6311111450195312,
+      "model_entry": "pipeline.joblib",
+      "parameters": {
+        "baseline": "linear_svm_tweeteval-b3a375b_preprocess-v1_baseline-001",
+        "grid": [
+          {
+            "classifier__C": [
+              0.5,
+              2.0
+            ],
+            "classifier__class_weight": [
+              null,
+              "balanced"
+            ]
+          },
+          {
+            "tfidf__ngram_range": [
+              [
+                1,
+                1
+              ]
+            ],
+            "classifier__class_weight": [
+              "balanced"
+            ]
+          }
+        ],
+        "folds": 3,
+        "cv_strategy": "StratifiedKFold(shuffle=True)",
+        "scoring": "f1_macro"
+      },
+      "best_parameters": {
+        "classifier__C": 0.5,
+        "classifier__class_weight": "balanced"
+      },
+      "artifact_sha256": {
+        "pipeline.joblib": "43953732babb4b9e535252d9e53a236dd906206463aa974df4fa317ad5425852",
+        "run.json": "1b8a9ef0d49a771ed2ae5488abc46fce15a2e37812fe0c44788992f539c5b362",
+        "search_trials.csv": "c3b414d915e1b211974d1fd46585cb566cddd495d395430202fe80cc77e6bd1f",
+        "validation_predictions.csv": "186d27f843d30b54197f336f3f4a99198567fd9cbb119f6e9bc4b4e0b62707c5"
+      }
+    },
+    {
+      "model_key": "bert",
+      "model": "BERT Base Uncased",
+      "family": "transformer",
+      "run_id": "bert_tweeteval-b3a375b_preprocess-v1_baseline-001",
+      "variant": "baseline",
+      "artifact": "artifacts/bert_tweeteval-b3a375b_preprocess-v1_baseline-001",
+      "validation_macro_f1": 0.7320020974787012,
+      "cpu_p50_ms": 56.7369,
+      "cpu_p95_ms": 75.08136499999998,
+      "model_size_mib": 418.57434272766113,
+      "model_entry": "model.safetensors",
+      "parameters": {
+        "checkpoint_repo": "google-bert/bert-base-uncased",
+        "checkpoint_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+        "max_length": 128,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.06,
+        "batch_size": 16,
+        "grad_accumulation": 1,
+        "epochs": 1,
+        "scheduler": "linear",
+        "optimizer": "AdamW",
+        "mixed_precision": "torch.bfloat16",
+        "checkpoint_selection": "highest_validation_macro_f1",
+        "train_batching": "length_grouped",
+        "padding_multiple": 8
+      },
+      "best_parameters": null,
+      "artifact_sha256": {
+        "config.json": "bb3696e8dde1c5ff83e072d10dc64ee5b675c8658a30fc756dadc568f57af3d8",
+        "model.safetensors": "fb91a06a3fec38662f44ab358364cbee3697485d87819bc5d1d1b5bcc1944032",
+        "run.json": "ffdc5f3406ebd86f77e5d143a258098abc668627d7c71fb0e38ae5a53e2dc98d",
+        "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+        "tokenizer.json": "79ea220416a57ca8acdf069d71875d5d2ddadef66021aeb6c120a7c546c04344",
+        "tokenizer_config.json": "87ad1b9152a48db68810172cbd14ab6983a177e4393fb567c0dd189ad4af5dfe",
+        "validation_predictions.csv": "41250b2463d72bda0608d157490777d0692ae790e13286f8a2da0470dc177604",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    },
+    {
+      "model_key": "twitter_roberta",
+      "model": "Twitter-RoBERTa Base",
+      "family": "transformer",
+      "run_id": "twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001",
+      "variant": "baseline",
+      "artifact": "artifacts/twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001",
+      "validation_macro_f1": 0.7386781017602758,
+      "cpu_p50_ms": 56.76275,
+      "cpu_p95_ms": 72.75938499999998,
+      "model_size_mib": 480.11066246032715,
+      "model_entry": "model.safetensors",
+      "parameters": {
+        "checkpoint_repo": "cardiffnlp/twitter-roberta-base",
+        "checkpoint_revision": "cbb417e9647b51504caf68cbe1af6bbf56da06b7",
+        "max_length": 128,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "warmup_ratio": 0.06,
+        "batch_size": 16,
+        "grad_accumulation": 1,
+        "epochs": 1,
+        "scheduler": "linear",
+        "optimizer": "AdamW",
+        "mixed_precision": "torch.bfloat16",
+        "checkpoint_selection": "highest_validation_macro_f1",
+        "train_batching": "length_grouped",
+        "padding_multiple": 8
+      },
+      "best_parameters": null,
+      "artifact_sha256": {
+        "config.json": "167c2f55916da71403be5da34365d5eb2b0f23c18ba2f57fe2bdc1c5b0cc0634",
+        "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+        "model.safetensors": "223918adc4467a7a589877be54a5e46195f175df3700f227b95588160337ad0a",
+        "run.json": "334250cb1d3ce1b91f475903189c2ae8c9b726ffa2c0e1d53aef124fea7e2e4d",
+        "special_tokens_map.json": "b72f59af007f804a5b6514f6ed8d59b4723349105471bcc3a881591fd586e2d5",
+        "tokenizer.json": "31d5eaa58f882f7259d27ee12c3adc89a200ae6329ef815dd97c9531e5b8d418",
+        "tokenizer_config.json": "68b8f76fe92223462e71e740e994bc0eeacffc607d19c3df6f5b5ced96771203",
+        "validation_predictions.csv": "cbafe85ae47443efc70a989806501f6d459182e70987dc17814928861a86e3f7",
+        "vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+      }
+    }
+  ]
+}

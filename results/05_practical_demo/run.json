@@ -1,0 +1,16 @@
+{
+  "executed_at_utc": "2026-11-29T08:12:18+00:00",
+  "run_id": "twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001",
+  "selection_lock_sha256": "ce719d5ea60bb00477ec131446370fdfd2169eb216e4af60bc2f7e6b8010c244",
+  "samples_sha256": "148e48c4912654b7629dd274331c9621d0dc200e4aea87681c1b5cf60ba52029",
+  "source_revision": "c8dfc674276348437481c2513882fc1d78ef062e",
+  "runner": "streamlit.testing.v1.AppTest via the Analyze sentiment form",
+  "streamlit": "1.67.0",
+  "torch": "2.9.1+cu126",
+  "device": "CPU",
+  "threads": 4,
+  "warmup_requests": 1,
+  "model_load_ms": 641.2518,
+  "inference_p50_ms": 104.4738,
+  "inference_p95_ms": 129.76447
+}

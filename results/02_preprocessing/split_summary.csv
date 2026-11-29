@@ -1,0 +1,4 @@
+﻿split,rows_before,rows_after,rows_removed,rows_with_text_changed_on_disk,rows_with_text_changed_at_evaluation
+train,45615,45582,33,4461,0
+validation,2000,2000,0,188,0
+test,12284,12284,0,0,1337

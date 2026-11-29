@@ -1,0 +1,17 @@
+﻿model_key,parameters,fold_1_macro_f1,fold_2_macro_f1,fold_3_macro_f1,cv_macro_f1,cv_macro_f1_std,cv_rank,mean_fit_seconds
+mnb,"{""classifier__alpha"": 0.1, ""tfidf__ngram_range"": [1, 1]}",0.54797608,0.54488374,0.54285896,0.54523959,0.00210416,2,0.57972074
+mnb,"{""classifier__alpha"": 0.1, ""tfidf__ngram_range"": [1, 2]}",0.56530123,0.56453415,0.56917502,0.56633680,0.00203121,1,1.59180768
+mnb,"{""classifier__alpha"": 0.5, ""tfidf__ngram_range"": [1, 1]}",0.50702059,0.51258795,0.51178457,0.51046437,0.00245711,3,0.70598745
+mnb,"{""classifier__alpha"": 0.5, ""tfidf__ngram_range"": [1, 2]}",0.49423142,0.49390979,0.50393908,0.49736010,0.00465390,4,2.31569020
+mnb,"{""classifier__alpha"": 1.0, ""tfidf__ngram_range"": [1, 1]}",0.46949150,0.46857592,0.47198655,0.47001799,0.00144129,5,0.79886373
+mnb,"{""classifier__alpha"": 1.0, ""tfidf__ngram_range"": [1, 2]}",0.45267571,0.45499347,0.45470564,0.45412494,0.00103148,6,2.39528672
+logreg,"{""classifier__C"": 0.5, ""classifier__class_weight"": null}",0.56407950,0.56871526,0.57020481,0.56766652,0.00260829,5,4.71865217
+logreg,"{""classifier__C"": 0.5, ""classifier__class_weight"": ""balanced""}",0.62070586,0.62466909,0.61056427,0.61864640,0.00593956,3,4.31608343
+logreg,"{""classifier__C"": 2.0, ""classifier__class_weight"": null}",0.60465369,0.60535369,0.60993461,0.60664733,0.00234196,4,6.32384849
+logreg,"{""classifier__C"": 2.0, ""classifier__class_weight"": ""balanced""}",0.63034137,0.62719250,0.62262741,0.62672043,0.00316685,1,5.61469460
+logreg,"{""classifier__class_weight"": ""balanced"", ""tfidf__ngram_range"": [1, 1]}",0.62594080,0.62978251,0.61640594,0.62404308,0.00562341,2,2.25040539
+linear_svm,"{""classifier__C"": 0.5, ""classifier__class_weight"": null}",0.60963309,0.61067039,0.61586540,0.61205629,0.00272653,2,3.05597734
+linear_svm,"{""classifier__C"": 0.5, ""classifier__class_weight"": ""balanced""}",0.62260491,0.62142859,0.62266814,0.62223388,0.00057001,1,3.04039152
+linear_svm,"{""classifier__C"": 2.0, ""classifier__class_weight"": null}",0.60112084,0.59432268,0.59988748,0.59844367,0.00295716,5,4.03097852
+linear_svm,"{""classifier__C"": 2.0, ""classifier__class_weight"": ""balanced""}",0.60443486,0.60175070,0.60384439,0.60334332,0.00115166,4,4.34439929
+linear_svm,"{""classifier__class_weight"": ""balanced"", ""tfidf__ngram_range"": [1, 1]}",0.61033958,0.61092263,0.61002028,0.61042750,0.00037359,3,2.01000492

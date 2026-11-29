@@ -1,0 +1,10 @@
+﻿split,label_id,label,count,percent_of_split
+train,0,negative,7093,15.54970953
+train,1,neutral,20673,45.32061822
+train,2,positive,17849,39.12967226
+validation,0,negative,312,15.60000000
+validation,1,neutral,869,43.45000000
+validation,2,positive,819,40.95000000
+test,0,negative,3972,32.33474438
+test,1,neutral,5937,48.33116249
+test,2,positive,2375,19.33409313
