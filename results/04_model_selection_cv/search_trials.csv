@@ -1,0 +1,13 @@
+model_key,config_id,parameters,fold_1_macro_f1,fold_2_macro_f1,fold_3_macro_f1,cv_macro_f1,cv_macro_f1_std,elapsed_seconds
+bert,cfg_1,"{""batch_size"": 32, ""epochs"": 1, ""learning_rate"": 2e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.70468,0.712224,0.70207,0.706325,0.004305,257.24
+bert,cfg_2,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 2e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.71662,0.721755,0.70981,0.716062,0.004892,498.29
+bert,cfg_3,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 3e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.720494,0.724252,0.7133,0.719349,0.004544,501.85
+bert,cfg_4,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 1e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.706133,0.716719,0.70579,0.709547,0.005073,500.3
+twitter_roberta,cfg_1,"{""batch_size"": 32, ""epochs"": 1, ""learning_rate"": 2e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.726159,0.73445,0.728479,0.729696,0.003492,276.01
+twitter_roberta,cfg_2,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 2e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.73372,0.740313,0.733165,0.735733,0.003247,539.37
+twitter_roberta,cfg_3,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 3e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.736,0.740584,0.735217,0.737267,0.002367,539.18
+twitter_roberta,cfg_4,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 1e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.726382,0.730905,0.72669,0.727992,0.002063,539.48
+twitter_roberta_2022,cfg_1,"{""batch_size"": 32, ""epochs"": 1, ""learning_rate"": 2e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.730945,0.73526,0.729347,0.73185,0.002498,274.75
+twitter_roberta_2022,cfg_2,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 2e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.736226,0.742001,0.737322,0.738516,0.002504,539.18
+twitter_roberta_2022,cfg_3,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 3e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.739132,0.740174,0.736509,0.738605,0.001542,538.68
+twitter_roberta_2022,cfg_4,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 1e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",0.731698,0.739423,0.732672,0.734598,0.003435,533.75

@@ -1,0 +1,4 @@
+model_key,model,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+twitter_roberta_2022,Twitter-RoBERTa 2022-154M,0.717437,0.708714,0.737489,0.719161,0.722687,0.717437,0.716058
+twitter_roberta,Twitter-RoBERTa Base,0.716949,0.707957,0.735174,0.718341,0.721273,0.716949,0.715975
+bert,BERT Base Uncased,0.696597,0.687692,0.705625,0.695379,0.69873,0.696597,0.696625

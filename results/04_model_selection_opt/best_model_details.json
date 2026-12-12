@@ -1,0 +1,59 @@
+{
+  "timings_per_model": {
+    "bert": {
+      "weighted_ce_sec": 235.54,
+      "focal_loss_sec": 230.15,
+      "cv3_ensemble_sec": 459.82,
+      "total_sec": 925.51
+    },
+    "twitter_roberta": {
+      "weighted_ce_sec": 259.23,
+      "focal_loss_sec": 254.52,
+      "cv3_ensemble_sec": 512.24,
+      "total_sec": 1025.99
+    },
+    "twitter_roberta_2022": {
+      "weighted_ce_sec": 256.51,
+      "focal_loss_sec": 250.8,
+      "cv3_ensemble_sec": 506.87,
+      "total_sec": 1014.2
+    }
+  },
+  "cv3_fold_val_macro_f1s": {
+    "bert": [
+      0.7062860042835992,
+      0.7157519701288239,
+      0.7199107699686643
+    ],
+    "twitter_roberta": [
+      0.7229447415801048,
+      0.7371965053712927,
+      0.7269412763852247
+    ],
+    "twitter_roberta_2022": [
+      0.7379572401228646,
+      0.7303458366213786,
+      0.7333698010234645
+    ]
+  },
+  "best_single_model": {
+    "id": "twitter_roberta_2022__focal_loss",
+    "test_raw_macro_f1": 0.6958527443925459,
+    "test_tuned_macro_f1": 0.7259789637964769,
+    "multipliers": [
+      0.65,
+      1.0,
+      0.86
+    ]
+  },
+  "best_overall": {
+    "id": "ensemble_3arch_focal",
+    "test_raw_macro_f1": 0.7063350008089565,
+    "test_tuned_macro_f1": 0.7349432094871444,
+    "multipliers": [
+      0.62,
+      1.0,
+      0.79
+    ]
+  }
+}

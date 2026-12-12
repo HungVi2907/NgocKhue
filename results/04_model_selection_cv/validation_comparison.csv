@@ -1,0 +1,4 @@
+model_key,model,stage3_frozen_val_macro_f1,stage4_cv_macro_f1,stage4_refit_val_macro_f1,gain_vs_frozen_pct_pts,best_config,cv_seconds,refit_seconds
+twitter_roberta_2022,Twitter-RoBERTa 2022-154M,0.690635,0.738605,0.735686,4.5051,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 3e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",1886.36,253.5
+twitter_roberta,Twitter-RoBERTa Base,0.682217,0.737267,0.735014,5.2797,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 3e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",1894.04,255.07
+bert,BERT Base Uncased,0.653981,0.719349,0.726442,7.2461,"{""batch_size"": 32, ""epochs"": 2, ""learning_rate"": 3e-05, ""warmup_ratio"": 0.06, ""weight_decay"": 0.01}",1757.69,235.73

@@ -1,0 +1,42 @@
+{
+  "executed_at_utc": "2026-12-12T06:17:36+00:00",
+  "run_id": "twitter_roberta_tweeteval-b3a375b_preprocess-v1_baseline-001",
+  "selection_lock_sha256": "ce719d5ea60bb00477ec131446370fdfd2169eb216e4af60bc2f7e6b8010c244",
+  "samples_sha256": "ba728d9d57c99cadf2cd508a2a16ac0f7ce623e70f19fd920eec74da51aa6e41",
+  "source": "SetFit/tweet_sentiment_extraction",
+  "source_split": "test",
+  "source_revision": "0d5359cfbb2470332f2b82e62269cf755e0ac5c3",
+  "runner": "streamlit.testing.v1.AppTest via the Analyze sentiment form",
+  "streamlit": "1.67.0",
+  "torch": "2.9.1+cu126",
+  "device": "CPU",
+  "threads": 4,
+  "warmup_requests": 1,
+  "model_load_ms": 525.2064,
+  "inference_p50_ms": 24.34475,
+  "inference_p95_ms": 45.07762999999999,
+  "accuracy": 0.74,
+  "macro_f1": 0.7290222376680268,
+  "macro_recall": 0.7407658676315393,
+  "weighted_f1": 0.7285983833391255,
+  "per_class": {
+    "negative": {
+      "precision": 0.7567567567567568,
+      "recall": 0.835820895522388,
+      "f1": 0.7943262411347518,
+      "support": 67
+    },
+    "neutral": {
+      "precision": 0.7021276595744681,
+      "recall": 0.4925373134328358,
+      "f1": 0.5789473684210527,
+      "support": 67
+    },
+    "positive": {
+      "precision": 0.7468354430379747,
+      "recall": 0.8939393939393939,
+      "f1": 0.8137931034482758,
+      "support": 66
+    }
+  }
+}

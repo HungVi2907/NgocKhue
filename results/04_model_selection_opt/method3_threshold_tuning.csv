@@ -1,0 +1,14 @@
+id,model,method,multipliers_neg_neu_pos,val_macro_f1_before,val_macro_f1_after,val_gain_pts,test_macro_f1_before,test_macro_f1_after,test_gain_pts,test_accuracy_after,test_macro_recall_after
+bert__weighted_ce,BERT Base Uncased,Method 1a: Weighted CE,0.55 / 1.00 / 0.95,0.703511,0.725498,2.1987,0.678767,0.698707,1.994,0.69847,0.719002
+bert__focal_loss,BERT Base Uncased,Method 1b: Focal Loss,0.65 / 1.00 / 0.84,0.696601,0.725178,2.8577,0.684026,0.709177,2.515,0.712472,0.709965
+bert__cv3_ensemble,BERT Base Uncased,Method 2a: 3-Fold CV Soft-Voting,1.25 / 1.00 / 0.93,0.718367,0.721605,0.3238,0.706327,0.706302,-0.0025,0.707913,0.713352
+twitter_roberta__weighted_ce,Twitter-RoBERTa Base,Method 1a: Weighted CE,0.44 / 1.00 / 0.75,0.704597,0.733356,2.8758,0.692312,0.72186,2.9548,0.71931,0.738346
+twitter_roberta__focal_loss,Twitter-RoBERTa Base,Method 1b: Focal Loss,0.64 / 1.00 / 1.05,0.70952,0.735886,2.6366,0.691248,0.714752,2.3504,0.712309,0.739082
+twitter_roberta__cv3_ensemble,Twitter-RoBERTa Base,Method 2a: 3-Fold CV Soft-Voting,0.95 / 1.00 / 1.20,0.735351,0.739906,0.4554,0.726663,0.72304,-0.3623,0.720938,0.740954
+twitter_roberta_2022__weighted_ce,Twitter-RoBERTa 2022-154M,Method 1a: Weighted CE,0.44 / 1.00 / 0.90,0.71087,0.744155,3.3286,0.689744,0.71818,2.8436,0.71646,0.74394
+twitter_roberta_2022__focal_loss,Twitter-RoBERTa 2022-154M,Method 1b: Focal Loss,0.65 / 1.00 / 0.86,0.71057,0.751598,4.1028,0.695853,0.725979,3.0126,0.724927,0.739302
+twitter_roberta_2022__cv3_ensemble,Twitter-RoBERTa 2022-154M,Method 2a: 3-Fold CV Soft-Voting,0.98 / 1.00 / 1.09,0.743029,0.746366,0.3337,0.729605,0.726304,-0.3302,0.725008,0.74148
+ensemble_3arch_weighted_ce,3-Arch Weighted CE Ensemble (3 models),Method 2b: Cross-Arch Soft-Voting,0.53 / 1.00 / 0.79,0.715,0.743497,2.8497,0.696061,0.721639,2.5577,0.719635,0.740201
+ensemble_3arch_focal,3-Arch Focal Loss Ensemble (3 models),Method 2b: Cross-Arch Soft-Voting,0.62 / 1.00 / 0.79,0.713625,0.744771,3.1146,0.706335,0.734943,2.8608,0.736894,0.734305
+ensemble_3arch_cv3_9models,3-Arch 3-Fold CV Ensemble (9 models),Method 2b: Cross-Arch Soft-Voting,1.09 / 1.00 / 1.09,0.740762,0.748158,0.7396,0.731507,0.728966,-0.2541,0.72745,0.743746
+ensemble_roberta_pair_cv3_6models,RoBERTa-Pair 3-Fold CV Ensemble (6 models),Method 2b: Cross-Arch Soft-Voting,1.26 / 1.00 / 1.31,0.737044,0.744103,0.7059,0.729552,0.718545,-1.1008,0.716135,0.744718

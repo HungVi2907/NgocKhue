@@ -1,0 +1,10 @@
+model_key,model,label,precision,recall,f1,support
+bert,BERT Base Uncased,negative,0.707209,0.726083,0.716522,3972
+bert,BERT Base Uncased,neutral,0.717009,0.665319,0.690197,5937
+bert,BERT Base Uncased,positive,0.638858,0.725474,0.679416,2375
+twitter_roberta,Twitter-RoBERTa Base,negative,0.711732,0.781974,0.745202,3972
+twitter_roberta,Twitter-RoBERTa Base,neutral,0.752188,0.651339,0.69814,5937
+twitter_roberta,Twitter-RoBERTa Base,positive,0.65995,0.772211,0.71168,2375
+twitter_roberta_2022,Twitter-RoBERTa 2022-154M,negative,0.706711,0.795317,0.748401,3972
+twitter_roberta_2022,Twitter-RoBERTa 2022-154M,neutral,0.757799,0.642412,0.695351,5937
+twitter_roberta_2022,Twitter-RoBERTa 2022-154M,positive,0.661633,0.774737,0.713732,2375

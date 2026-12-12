@@ -1,0 +1,8 @@
+id,model,method,val_macro_f1,test_accuracy,test_macro_f1,test_macro_recall,test_neg_recall,test_neu_recall,test_pos_recall
+bert__cv3_ensemble,BERT Base Uncased,Method 2a: 3-Fold CV Soft-Voting,0.718367,0.709134,0.706327,0.711219,0.719789,0.700185,0.713684
+twitter_roberta__cv3_ensemble,Twitter-RoBERTa Base,Method 2a: 3-Fold CV Soft-Voting,0.735351,0.72452,0.726663,0.73999,0.793555,0.662624,0.763789
+twitter_roberta_2022__cv3_ensemble,Twitter-RoBERTa 2022-154M,Method 2a: 3-Fold CV Soft-Voting,0.743029,0.728183,0.729605,0.742149,0.795569,0.670035,0.760842
+ensemble_3arch_weighted_ce,3-Arch Weighted CE Ensemble (3 models),Method 2b: Cross-Arch Soft-Voting,0.715,0.692364,0.696061,0.734509,0.917422,0.507158,0.778947
+ensemble_3arch_focal,3-Arch Focal Loss Ensemble (3 models),Method 2b: Cross-Arch Soft-Voting,0.713625,0.702214,0.706335,0.739074,0.903323,0.538319,0.775579
+ensemble_3arch_cv3_9models,3-Arch 3-Fold CV Ensemble (9 models),Method 2b: Cross-Arch Soft-Voting,0.740762,0.730544,0.731507,0.741745,0.780967,0.685531,0.758737
+ensemble_roberta_pair_cv3_6models,RoBERTa-Pair 3-Fold CV Ensemble (6 models),Method 2b: Cross-Arch Soft-Voting,0.737044,0.727695,0.729552,0.742092,0.795821,0.668351,0.762105

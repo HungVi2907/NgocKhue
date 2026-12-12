@@ -1,0 +1,15 @@
+{
+  "selected_model": {
+    "model_key": "twitter_roberta_2022",
+    "model": "Twitter-RoBERTa 2022-154M",
+    "stage3_frozen_val_macro_f1": 0.690635,
+    "stage4_cv_macro_f1": 0.738605,
+    "stage4_refit_val_macro_f1": 0.735686,
+    "gain_vs_frozen_pct_pts": 4.5051,
+    "best_config": "{\"batch_size\": 32, \"epochs\": 2, \"learning_rate\": 3e-05, \"warmup_ratio\": 0.06, \"weight_decay\": 0.01}",
+    "cv_seconds": 1886.36,
+    "refit_seconds": 253.5
+  },
+  "folds": 3,
+  "seed": 42
+}

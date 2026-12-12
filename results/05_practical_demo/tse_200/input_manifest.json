@@ -1,0 +1,30 @@
+{
+  "samples_path": "data/processed/practical_demo/v2_tse_200/samples.jsonl",
+  "samples_sha256": "ba728d9d57c99cadf2cd508a2a16ac0f7ce623e70f19fd920eec74da51aa6e41",
+  "size": 200,
+  "reference_labels": {
+    "negative": 67,
+    "positive": 66,
+    "neutral": 67
+  },
+  "features": {
+    "negation": 22,
+    "mention_or_url": 9,
+    "hashtag": 3
+  },
+  "source": "SetFit/tweet_sentiment_extraction",
+  "source_split": "test",
+  "source_revision": "0d5359cfbb2470332f2b82e62269cf755e0ac5c3",
+  "source_sha256": "da4fd3fdf9f0cd04198588f748bb854af2bf2a2a59e7126e281ebdba6f81b175",
+  "source_license": "unknown",
+  "seed": 42,
+  "selection": "Test split tweets with 67/67/66 label quota, covering text features and 0 TweetEval overlap",
+  "tweeteval_sentiment_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "overlap_check_split_sizes": {
+    "train": 45615,
+    "validation": 2000,
+    "test": 12284
+  },
+  "overlap_key": "Stage 2 text normalization followed by Unicode case folding",
+  "selected_tweeteval_matches": 0
+}

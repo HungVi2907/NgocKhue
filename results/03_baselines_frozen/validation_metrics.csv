@@ -1,0 +1,4 @@
+model_key,model,method,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,elapsed_seconds,gpu
+twitter_roberta_2022,Twitter-RoBERTa 2022-154M,frozen_backbone_mean_pool + logistic_regression_probe,0.7105,0.698032,0.685621,0.690635,0.713783,0.7105,0.710808,48.03,NVIDIA L4
+twitter_roberta,Twitter-RoBERTa Base,frozen_backbone_mean_pool + logistic_regression_probe,0.701,0.689638,0.676846,0.682217,0.703383,0.701,0.701126,33.15,NVIDIA L4
+bert,BERT Base Uncased,frozen_backbone_mean_pool + logistic_regression_probe,0.68,0.663868,0.647327,0.653981,0.682233,0.68,0.679553,34.41,NVIDIA L4

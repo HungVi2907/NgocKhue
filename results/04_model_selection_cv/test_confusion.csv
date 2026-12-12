@@ -1,0 +1,10 @@
+model_key,true_label,pred_negative,pred_neutral,pred_positive
+bert,negative,2884,967,121
+bert,neutral,1134,3950,853
+bert,positive,60,592,1723
+twitter_roberta,negative,3106,782,84
+twitter_roberta,neutral,1209,3867,861
+twitter_roberta,positive,49,492,1834
+twitter_roberta_2022,negative,3159,727,86
+twitter_roberta_2022,neutral,1268,3814,855
+twitter_roberta_2022,positive,43,492,1840

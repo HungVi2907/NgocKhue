@@ -1,0 +1,7 @@
+id,model,method,val_macro_f1,test_accuracy,test_macro_f1,test_macro_recall,test_neg_recall,test_neu_recall,test_pos_recall
+bert__weighted_ce,BERT Base Uncased,Method 1a: Weighted CE,0.703511,0.67649,0.678767,0.711015,0.893001,0.510359,0.729684
+bert__focal_loss,BERT Base Uncased,Method 1b: Focal Loss,0.696601,0.681374,0.684026,0.710437,0.883182,0.532761,0.715368
+twitter_roberta__weighted_ce,Twitter-RoBERTa Base,Method 1a: Weighted CE,0.704597,0.688375,0.692312,0.73045,0.907855,0.505811,0.777684
+twitter_roberta__focal_loss,Twitter-RoBERTa Base,Method 1b: Focal Loss,0.70952,0.687317,0.691248,0.730508,0.905841,0.502948,0.782737
+twitter_roberta_2022__weighted_ce,Twitter-RoBERTa 2022-154M,Method 1a: Weighted CE,0.71087,0.686096,0.689744,0.732074,0.910876,0.493347,0.792
+twitter_roberta_2022__focal_loss,Twitter-RoBERTa 2022-154M,Method 1b: Focal Loss,0.71057,0.692852,0.695853,0.733998,0.898288,0.518444,0.785263
